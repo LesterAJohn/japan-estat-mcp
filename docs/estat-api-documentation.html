@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" />
+<script>var _paq = _paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://www.e-stat.go.jp/matomo/" : "http://www.e-stat.go.jp/matomo/");_paq.push(["setSiteId", "3"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);_paq.push(["setDoNotTrack", 1]);_paq.push(["setCookieDomain", ".www.e-stat.go.jp"]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}_paq.push(["setIgnoreClasses", ["no-tracking","colorbox"]]);_paq.push(["enableLinkTracking"]);var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();</script>
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/api/themes/custom/estat/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>e-Stat API | e-Stat API</title>
+    <link rel="stylesheet" media="all" href="/api/libraries/drupal-superfish/css/superfish.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/align.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/fieldgroup.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/container-inline.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/clearfix.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/details.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/hidden.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/item-list.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/js.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/nowrap.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/position-container.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/reset-appearance.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/resize.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/system-status-counter.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/system-status-report-counters.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/system-status-report-general-info.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/system/css/components/tablesort.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/core/modules/views/css/views.module.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/themes/custom/estat/bootstrap/css/bootstrap.min.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/themes/custom/estat/css/3.3.7/overrides.min.css?tmwsrr" />
+<link rel="stylesheet" media="all" href="/api/themes/custom/estat/css/custom_style.css?tmwsrr" />
+
+    
+  </head>
+  <body class="path-frontpage has-glyphicons">
+    <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="nav-container">
+    <header class="header">
+    <div class="container">
+                                <div class="region region-header1">
+    <section id="block-hetsutarokoestat" class="block block-block-content block-block-content92e71c13-7430-494f-a8cb-94b5d1536226 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><h1><a href="/api/en"><img alt="e-stat API" src="/api/themes/custom/estatapi/logo_API_en.png"></a></h1>
+</div>
+      
+  </section>
+
+
+  </div>
+
+                          <div class="header_nav_outer">
+                                        <div class="region region-header2">
+    <section class="language-switcher-language-url block block-language block-language-blocklanguage-interface clearfix" id="block-language-switcher" role="navigation">
+  
+    
+
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;en&quot;:&quot;&quot;}" data-drupal-link-system-path="&lt;front&gt;" class="en is-active" aria-current="page"><a href="/api/en?en=" class="language-link is-active" hreflang="en" data-drupal-link-query="{&quot;en&quot;:&quot;&quot;}" data-drupal-link-system-path="&lt;front&gt;" aria-current="page">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;en&quot;:&quot;&quot;}" data-drupal-link-system-path="&lt;front&gt;" class="ja"><a href="/api/?en=" class="language-link" hreflang="ja" data-drupal-link-query="{&quot;en&quot;:&quot;&quot;}" data-drupal-link-system-path="&lt;front&gt;">Japanese</a></li></ul>
+  </section>
+
+
+  </div>
+
+                                </div>
+                      </div>
+  </header>
+      <div class="gnav_header superfish-header">
+                            <div class="region region-header4">
+    <div class="search-block-form block block-search block-search-form-block" data-drupal-selector="search-block-form" id="block-search" role="search">
+  
+      <h2 class="visually-hidden">検索フォーム</h2>
+    
+      <form action="/api/en/search/node" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="15" maxlength="128" /><span class="input-group-btn"><button type="submit" value="Search" class="button js-form-submit form-submit btn-primary btn icon-only"><span class="sr-only">Search</span><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span></button></span></div>
+
+  
+  
+      <div id="edit-keys--description" class="description help-block">
+      Enter the terms you wish to search for.
+    </div>
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+
+  </div>
+
+  </div>
+
+                            </div>
+      <div class="gnav superfish">
+    <div class="container">
+                     <div class="region region-navigation">
+    <section id="block-mainnavigationen-3" class="block block-superfish block-superfishmain-navigation-en clearfix">
+  
+    
+
+      
+<ul id="superfish-main-navigation-en" class="menu sf-menu sf-main-navigation-en sf-horizontal sf-style-none">
+   <li class="sf-search-block"><form class="search-block-form" data-drupal-selector="search-block-form-2" action="/api/en/search/node" method="get" id="search-block-form--2" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys--2" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys--2" name="keys" value="" size="15" maxlength="128" /><span class="input-group-btn"><button type="submit" value="Search" class="button js-form-submit form-submit btn-primary btn icon-only"><span class="sr-only">Search</span><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span></button></span></div>
+
+  
+  
+      <div id="edit-keys--2--description" class="description help-block">
+      Enter the terms you wish to search for.
+    </div>
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions--2"></div>
+
+</form>
+</li>
+     
+
+  
+  <li id="main-navigation-en-menu-link-content5bd0331c-becf-4ad0-8d82-1cd4989bdb33" class="active-trail sf-depth-1 sf-no-children sf-first" role="none">
+    
+          <a href="/api/en" class="is-active sf-depth-1" role="menuitem">Home</a>
+    
+    
+    
+    
+      </li>
+
+
+            
+  <li id="main-navigation-en-menu-link-content79365629-a9cc-44e9-ae15-64d110c6944c" class="sf-depth-1 menuparent" role="none">
+    
+          <a href="/api/en/api-info" class="sf-depth-1 menuparent" role="menuitem" aria-haspopup="menu" aria-expanded="false">Overview</a>
+    
+    
+    
+              <ul role="menu">
+      
+      
+
+  
+  <li id="main-navigation-en-menu-link-content79365629-a9cc-44e9-ae15-64d110c6944c--2" class="sf-depth-1 sf-clone-parent sf-no-children sf-first" role="none">
+    
+          <a href="/api/en/api-info" class="sf-depth-1" role="menuitem">Overview</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content8dc21f38-bdb1-40a8-ac95-a427c09038dc" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-info/api-guide" class="sf-depth-2" role="menuitem">User Guide</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content04e486bd-c7ce-48ef-ab47-7fe861d3c31f" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-info/api-spec" class="sf-depth-2" role="menuitem">API Specifications</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentcf230cca-68cc-4123-b462-815da79f9829" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-info/api-data" class="sf-depth-2" role="menuitem">Data</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentee19ac66-23de-4985-b7dd-75e358759d7a" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-info/statsfield" class="sf-depth-2" role="menuitem">Theme of Statistics</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentd00d10d0-6b79-474b-aed3-bf0fda311f1b" class="sf-depth-2 sf-clone-parent sf-no-children sf-last" role="none">
+    
+          <a href="/api/en/api-info/credit" class="sf-depth-2" role="menuitem">Credit</a>
+    
+    
+    
+    
+      </li>
+
+
+
+              </ul>
+      
+    
+    
+      </li>
+
+
+            
+  <li id="main-navigation-en-menu-link-contentd813dcef-ca43-4420-be24-58b735409552" class="sf-depth-1 menuparent sf-last" role="none">
+    
+          <a href="/api/en/api-dev" class="sf-depth-1 menuparent" role="menuitem" aria-haspopup="menu" aria-expanded="false">Tips for developers</a>
+    
+    
+    
+              <ul role="menu">
+      
+      
+
+  
+  <li id="main-navigation-en-menu-link-contentd813dcef-ca43-4420-be24-58b735409552--2" class="sf-depth-1 sf-clone-parent sf-no-children sf-first" role="none">
+    
+          <a href="/api/en/api-dev" class="sf-depth-1" role="menuitem">Tips for developers</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentf3f54b1b-b26b-4a67-8570-e263b8f44e86" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/dev_guide" class="sf-depth-2" role="menuitem">Development Guide</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentcad4ea27-ed0f-41db-a5ba-43cc76ebddcf" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/how_to_use" class="sf-depth-2" role="menuitem">How to use API</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content26a5dad6-5649-4452-97f2-f087ab0e9681" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/testform" class="sf-depth-2" role="menuitem">API Test Form</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content719d5bee-149f-4aa9-9752-fc3f74ee9582" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/app-sample" class="sf-depth-2" role="menuitem">Samples</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content9bce6dc8-299f-45f4-87f8-6689e1a0b1c8" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/github" class="sf-depth-2" role="menuitem">GitHub</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-content9edbf125-8d33-44d8-b607-5b94c09a7d1d" class="sf-depth-2 sf-clone-parent sf-no-children" role="none">
+    
+          <a href="/api/en/api-dev/case" class="sf-depth-2" role="menuitem">Applications developed with our API</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-navigation-en-menu-link-contentb7b3e588-72fd-46df-9b30-f7040193ade4" class="sf-depth-2 sf-clone-parent sf-no-children sf-last" role="none">
+    
+          <a href="/api/en/api-dev/faq" class="sf-depth-2" role="menuitem">FAQ</a>
+    
+    
+    
+    
+      </li>
+
+
+
+              </ul>
+      
+    
+    
+      </li>
+
+
+</ul>
+
+  </section>
+
+
+  </div>
+
+                </div>
+  </div>
+  </div>
+
+  <main id="main-content" class="js-quickedit-main-content l-main">
+
+             <div class="l-front1To2">
+      <div class="container">
+                                                              <div class="l-front1">
+                  <div class="region region-front1">
+    <section class="views-element-container block block-views block-views-blockslideshow-block-1 clearfix" id="block-views-block-slideshow-block-1">
+  
+    
+
+      <div class="form-group"><div class="view view-slideshow view-id-slideshow view-display-id-block_1 js-view-dom-id-7a4c850c124d8a7ecb3e19caaac4c101c7c18c2b6c023f7f81b13e8ad832524a">
+  
+    
+      
+      <div class="view-content">
+      <div class="item-list">
+  
+  <ul class="js-front3-topicslider">
+
+          <li><div class="views-field views-field-field-slideshow-img"><div class="field-content">  <a href="/api/en/info-cat/topics/gis-20191018" hreflang="en"><img loading="lazy" src="/api/sites/default/files/2019-10/API-preview_1_1.png" width="1280" height="332" alt="We inform that the API has been able to fetch subregions and area mesh on version 3.0." typeof="foaf:Image" class="img-responsive" />
+</a>
+</div></div><span class="views-field views-field-title"><span class="field-content"><div class="slider-text"><span><time datetime="2022-10-20T03:24:16+09:00">2022-10-20</time>
+</span><a href="/api/en/info-cat/topics/gis-20191018" hreflang="en">The API has been able to fetch subregions and area mesh on version 3.0.</a> </div></span></span></li>
+          <li><div class="views-field views-field-field-slideshow-img"><div class="field-content">  <a href="/api/en/info-cat/topics/gis-20191018" hreflang="en"><img loading="lazy" src="/api/sites/default/files/2019-10/API-preview_1_1.png" width="1280" height="332" alt="We inform that the API has been able to fetch subregions and area mesh on version 3.0." typeof="foaf:Image" class="img-responsive" />
+</a>
+</div></div><span class="views-field views-field-title"><span class="field-content"><div class="slider-text"><span><time datetime="2022-10-20T03:24:16+09:00">2022-10-20</time>
+</span><a href="/api/en/info-cat/topics/gis-20191018" hreflang="en">The API has been able to fetch subregions and area mesh on version 3.0.</a> </div></span></span></li>
+    
+  </ul>
+
+</div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </section>
+
+
+  </div>
+
+              </div>
+                      
+                                              <div class="l-front2">
+                  <div class="region region-front2">
+    <section id="block-top-description" class="block block-block-content block-block-content28cd41dc-ce9e-49ff-b684-02475b89c2f0 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><p>This API provides statistical data of e-Stat in a machine-readable format.</p></div>
+      
+  </section>
+
+
+  </div>
+
+              </div>
+                            </div>
+    </div>
+     
+        
+            <div class="l-front4To6">
+      <div class="container">
+        <div class="row">
+
+                                              <div class="col-sm-4 js-matchHeightByRow b-front4">
+                  <div class="region region-front4">
+    <section id="block-function" class="block block-block-content block-block-contentbc401606-d895-4993-9013-ccc1cf22a2e2 clearfix">
+  
+      <h2 class="block-title">Overview</h2>
+    
+
+      
+            <div class="field field--name-field-description field--type-string field--label-hidden field--item">Access the links below for API function overview or specifications etc.</div>
+      
+      <div class="field field--name-field-li field--type-link field--label-hidden field--items">
+              <div class="field--item"><a href="/api/en/api-info/api-guide">User Guide</a></div>
+              <div class="field--item"><a href="/api/en/api-info/api-spec">API Specifications</a></div>
+              <div class="field--item"><a href="/api/en/api-info/api-data">Data</a></div>
+              <div class="field--item"><a href="/api/en/api-info/statsfield">Theme of Statistics</a></div>
+              <div class="field--item"><a href="/api/en/api-info/credit">Credit</a></div>
+          </div>
+  
+  </section>
+
+
+  </div>
+
+              </div>
+                      
+                                              <div class="col-sm-4 js-matchHeightByRow b-front5">
+                  <div class="region region-front5">
+    <section id="block-login" class="block block-block-content block-block-content9d7a25aa-e34a-4b80-8447-188842b9b478 clearfix">
+  
+      <h2 class="block-title">Registration/Login</h2>
+    
+
+      
+            <div class="field field--name-field-description field--type-string field--label-hidden field--item">Registration on e-Stat must be required for utilizing API functions. Register yourself on e-Stat first if you have not registered yet.</div>
+      
+      <div class="field field--name-field-li field--type-link field--label-hidden field--items">
+              <div class="field--item"><a href="https://www.e-stat.go.jp/en/mypage/user/preregister">Sign up</a></div>
+              <div class="field--item"><a href="https://www.e-stat.go.jp/en/mypage/login">Sign in</a></div>
+          </div>
+  
+  </section>
+
+
+  </div>
+
+              </div>
+                      
+                                              <div class="col-sm-4 js-matchHeightByRow b-front6">
+                  <div class="region region-front6">
+    <section id="block-development-info" class="block block-block-content block-block-content3eba0c7d-a9ab-4dbb-85bd-7332da3d1d8c clearfix">
+  
+      <h2 class="block-title">Tips for developers</h2>
+    
+
+      
+            <div class="field field--name-field-description field--type-string field--label-hidden field--item">We provide helpful information when developing application with API functions.</div>
+      
+      <div class="field field--name-field-li field--type-link field--label-hidden field--items">
+              <div class="field--item"><a href="/api/en/api-dev/dev_guide">Development Guide</a></div>
+              <div class="field--item"><a href="/api/en/api-dev/how_to_use">How to use API</a></div>
+              <div class="field--item"><a href="/api/en/api-dev/testform">API Test form</a></div>
+              <div class="field--item"><a href="/api/en/api-dev/app-sample">Samples</a></div>
+              <div class="field--item"><a href="/api/en/api-dev/case">Applications developed with our API</a></div>
+              <div class="field--item"><a href="/api/en/api-dev/faq">FAQ</a></div>
+          </div>
+  
+  </section>
+
+
+  </div>
+
+              </div>
+                      
+        </div>
+      </div>
+    </div>
+    
+        <div class="l-front7To8">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-8 l-front7">
+                                                        <div class="region region-front7">
+    <section class="views-element-container block block-views block-views-blockinfocategory-block-1 clearfix" id="block-views-block-infocategory-block-1-2">
+  
+    
+
+      <div class="form-group"><div class="b-front7-info view view-infocategory view-id-infocategory view-display-id-block_1 js-view-dom-id-da3288076e886a52e9c38b2b361092e328175798945dcea316352b57f8d22a77">
+  
+    
+      <div class="view-header">
+      <h2 class="b-front7-info_h2">Information<small><a href="/api/en/info-cat/">See all</a></small></h2>
+
+    </div>
+      
+      <div class="view-content">
+      <div class="item-list">
+  
+  <ul class="b-front7-info-list">
+
+          <li><div class="views-field views-field-nothing"><span class="field-content"><span class="left"><span class="date"><time datetime="2022-10-20T03:24:16+09:00">2022-10-20</time>
+</span><span class="cat"><a href="/api/en/info-cat/topics" hreflang="en">Topics</a></span></span><span class="text"><a href="/api/en/info-cat/topics/gis-20191018" hreflang="en">The API has been able to fetch subregions and area mesh on version 3.0.</a></span></span></div></li>
+    
+  </ul>
+
+</div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </section>
+
+
+  </div>
+
+                                    </div>
+          <div class="col-sm-4 l-front8">
+                                                        <div class="region region-front8">
+    <section class="views-element-container block block-views block-views-blockrelated-link-block-1 clearfix" id="block-views-block-related-link-block-1">
+  
+    
+
+      <div class="form-group"><div class="view view-related-link view-id-related_link view-display-id-block_1 js-view-dom-id-430d72c42d9ed5af2cc53ce271a48fbb62759d0302c071de3a8e8277ef5c3d16">
+  
+    
+      <div class="view-header">
+      <h2 class="b-front8-link_h2">Links</h2>
+
+    </div>
+      
+      <div class="view-content">
+          <div class="row views-row"><a href="https://www.e-stat.go.jp/en/" target="_blank">  <img loading="lazy" src="/api/sites/default/files/2022-10/banner_estat-en_0.png" width="354" height="77" alt="e-Stat" typeof="foaf:Image" class="img-responsive" />
+
+</a><a href="https://www.stat.go.jp/english/ " target="_blank">  <img loading="lazy" src="/api/sites/default/files/2022-10/banner_toukei_en_0.gif" width="354" height="77" alt="Statistics Bureau" typeof="foaf:Image" class="img-responsive" />
+
+</a><a href="https://www.nstac.go.jp/en/ " target="_blank">  <img loading="lazy" src="/api/sites/default/files/2022-10/nstac_logo_en.gif" width="354" height="77" alt="National Statistics Center" typeof="foaf:Image" class="img-responsive" />
+
+</a><a href="https://2020.lodc.jp/ " target="_blank">  <img loading="lazy" src="/api/sites/default/files/2020-08/bnr_LODChallenge2020.png" width="354" height="100" alt="LOD Challenge 2020" typeof="foaf:Image" class="img-responsive" />
+
+</a></div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </section>
+
+
+  </div>
+
+                                    </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+        <div class="region region-footer">
+    <section class="views-element-container block block-views block-views-blocksns-link-block-1 clearfix" id="block-views-block-sns-link-block-1">
+  
+    
+
+      <div class="form-group"><div class="view view-sns-link view-id-sns_link view-display-id-block_1 js-view-dom-id-d1617c4810b6a8664d22f1e4b0b363d49dfb58555ca83027f30494da89f3183c">
+  
+    
+      
+      <div class="view-content">
+          <div class="container views-row"></div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </section>
+
+<section id="block-footer-bottom" class="block block-block-content block-block-content68ecdf33-a4f5-4d01-a26a-b0e80dafe17b clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><footer class="footer">
+<nav class="footer-nav">
+<div class="container footer-container">
+<h2>About this website</h2>
+
+<ul>
+	<li><a href="/api/en/contact">Contact</a></li>
+	<li><a href="/api/en/terms-of-use">Terms of Use</a></li>
+	<li><a href="/en/privacy">Privacy Policy</a></li>
+</ul>
+</div>
+</nav>
+</footer>
+</div>
+      
+  </section>
+
+
+  </div>
+
+  
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/api\/","pathPrefix":"en\/","currentPath":"node","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en","currentQuery":{"en":""}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"superfish":{"superfish-main-navigation-en":{"id":"superfish-main-navigation-en","sf":{"animation":{"opacity":"show","height":"show"},"speed":"fast","autoArrows":true,"dropShadows":true},"plugins":{"touchscreen":{"disableHover":0,"cloneParent":1,"mode":"always_active"},"smallscreen":{"cloneParent":1,"mode":"window_width","accordionButton":0,"title":"menu"},"supposition":true,"supersubs":{"maxWidth":"50"}}}},"ajaxTrustedUrl":{"\/api\/en\/search\/node":true},"user":{"uid":0,"permissionsHash":"d3bd771b52d2e5bb8960631bdac9c1e4a72e30480858062e86c6f157dcc2e5b3"}}</script>
+<script src="/api/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/api/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/api/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/api/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
+<script src="/api/core/misc/drupal.js?v=10.6.19"></script>
+<script src="/api/core/misc/drupal.init.js?v=10.6.19"></script>
+<script src="/api/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tmwsrr"></script>
+<script src="/api/themes/contrib/bootstrap/js/drupal.bootstrap.js?tmwsrr"></script>
+<script src="/api/themes/contrib/bootstrap/js/attributes.js?tmwsrr"></script>
+<script src="/api/themes/contrib/bootstrap/js/theme.js?tmwsrr"></script>
+<script src="/api/themes/contrib/bootstrap/js/popover.js?tmwsrr"></script>
+<script src="/api/themes/custom/estat/bootstrap/js/bootstrap.min.js?tmwsrr"></script>
+<script src="/api/themes/custom/estat/js/custom_script.js?tmwsrr"></script>
+<script src="/api/themes/custom/estat/js/jquery.matchHeight-min.js?v=0.7.2"></script>
+<script src="/api/themes/custom/estat/js/slick.min.js?v=1.6.0"></script>
+<script src="/api/modules/contrib/matomo/js/matomo.js?tmwsrr"></script>
+<script src="/api/modules/contrib/superfish/js/superfish.js?v=2.0"></script>
+<script src="/api/libraries/drupal-superfish/superfish.js?tmwsrr"></script>
+<script src="/api/libraries/drupal-superfish/jquery.hoverIntent.minified.js?tmwsrr"></script>
+<script src="/api/libraries/drupal-superfish/sfsmallscreen.js?tmwsrr"></script>
+<script src="/api/libraries/drupal-superfish/supersubs.js?tmwsrr"></script>
+<script src="/api/libraries/drupal-superfish/supposition.js?tmwsrr"></script>
+<script src="/api/libraries/drupal-superfish/sftouchscreen.js?tmwsrr"></script>
+
+  </body>
+</html>
